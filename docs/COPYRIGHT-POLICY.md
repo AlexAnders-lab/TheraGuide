@@ -7,9 +7,9 @@ check below before it is merged.
 > ⚠️ **Important: "adaptation" is not a loophole.** A reworded, shortened,
 > translated or re-ordered version of a copyrighted questionnaire or book
 > passage is a *derivative work* — it still needs the rights holder's
-> permission. So for anything uncertain, TheraGuide does **not** adapt the
-> protected text. It writes **original material from scratch**, based on ideas
-> and methods (which copyright does not protect), and links to the original.
+> permission. So TheraGuide does **not** adapt protected text. It writes
+> **original material from scratch**, based on ideas and methods (which
+> copyright does not protect), and cites books as sources.
 >
 > **A disclaimer does not fix this either.** Labels such as "unofficial",
 > "personal use only" or "own interpretation" do not make copying or adapting
@@ -23,39 +23,55 @@ check below before it is merged.
 | Therapeutic ideas, principles and methods: cognitive restructuring, behavioural activation, exposure, Socratic questioning, the cognitive model, schema concepts | The exact text of books, manuals, handouts and worksheets |
 | General structure of evidence-based treatment (e.g. "psychoeducation → monitoring → intervention → relapse prevention") | Item wording, response options and layout of commercial scales |
 | Facts and research findings, including published severity ranges (with citation) | Scoring-manual text, norm tables, interpretation text copied or paraphrased from a manual |
-| Names of instruments, references and where to obtain them | Translations of protected instruments |
+| Names of instruments and references to the literature | Translations of protected instruments |
 
-## Traffic-light check for every item
+## Public scope: only what is free for public use
 
-### 🟢 Green — may be included
+Decision of 2026-12-11: the public app and this repository contain **only**
+what is confirmed free for public use. Everything else is left out entirely.
+
+### ✅ In the public app
 1. **Original TheraGuide content**: written from scratch by the project, with
    references to sources ("further reading"), no copied sentences, no
    chapter-by-chapter paraphrase of a single book.
-2. **Instruments whose holders explicitly allow free reproduction**, verified
-   at an official source and recorded with date in
-   `THIRD_PARTY_INSTRUMENTS.md` (e.g. PHQ-9, GAD-7, PCL-5, WHO-5 for the
-   non-commercial build). The holder's **terms of use** must allow use in an
-   app open by public link, not only copying. Embedded in full, with citation.
+2. **Instruments whose holders allow free reproduction and use in an app open
+   by public link**, verified at an official source and recorded with date in
+   [`THIRD_PARTY_INSTRUMENTS.md`](THIRD_PARTY_INSTRUMENTS.md): currently PHQ-9,
+   GAD-7, PCL-5 and WHO-5 (non-commercial build). Embedded in full, exactly as
+   published, with citation and a link to the official source.
 
-### 🟡 Yellow — link or conditional use only
-Free to use **under conditions** TheraGuide does not meet yet (e.g. no use in
-public apps, clinical setting only, training required, safety-critical, unclear
-translation rights), e.g. DASS-21 and C-SSRS. **Not embedded**: the app shows a
-card with name, purpose, score interpretation in our own words, reference and
-the official link. Embedding later only after the condition is documented as met.
+### ⛔ Not in the public app at all
+Everything else: instruments with conditions the app does not meet (e.g.
+DASS-21, C-SSRS), commercial or permission-only instruments (e.g. BDI-II, BAI,
+BHS, Y-BOCS), anything whose status is not confirmed, and copyrighted
+literature (see "Literature" below).
 
-### 🔴 Red — never included, never adapted
-Commercial or permission-only instruments (e.g. BDI-II, BAI, BHS, Y-BOCS) and
-copyrighted books/manuals/worksheets. The app shows **only**: name, what it
-measures, how scores are interpreted **in our own words**, reference, and the
-publisher's link to obtain a licensed copy. No items, no response options, no
-manual text, no norm tables. Card format and rules for "own words":
-[`INSTRUMENT-CARDS.md`](INSTRUMENT-CARDS.md).
+For these the public app has **no item, no card, no description, no score
+interpretation and no link**. A clinician who wants one obtains the official
+version from its holder. The register keeps their names only as a record of
+what was checked and excluded.
+
+An instrument can move into the public scope later only after its holder's
+terms are confirmed at the official source and recorded with date.
+
+## Private personal layer
+
+Anything outside the public scope, including material from the author's own
+Drive "My CBT", is for the author's personal use only and belongs to a
+separate **private personal layer**. It:
+
+- is **never** committed to this repository, its branches, issues or pull
+  requests, and never published on the public site;
+- is never bundled into the public app, not even hidden or behind a switch;
+- contains no patient data.
+
+Where the private layer will live (and how it connects to the app, if at all)
+is **still open** and will be decided separately.
 
 ## Original tools instead of adaptations
 
-Where a clinician needs a form and the "classic" one is protected, TheraGuide
-offers an **original form** designed from the general method, e.g.:
+Where a clinician needs a form and the "classic" one is not free for public
+use, TheraGuide offers an **original form** designed from the general method, e.g.:
 
 - thought record (situation → automatic thought → emotion → evidence →
   balanced thought) — a generic CBT method, our own layout and wording;
@@ -75,15 +91,33 @@ Every measure card, protocol card, the app's start screen and the README carry:
 > Не заменяет клиническую оценку. Не является медицинской рекомендацией.
 > Not a substitute for clinical assessment. Not medical advice.
 
-Risk-related cards also carry the safety line from `INSTRUMENT-CARDS.md`.
+Risk-related cards also carry the safety line from [`INSTRUMENT-CARDS.md`](INSTRUMENT-CARDS.md).
 
-## Books and literature
+## Literature: same rule as instruments
 
-- Books (e.g. J. Beck, Leahy, Young) are **cited as sources**, never quoted
-  beyond a short, attributed phrase when wording matters.
-- Content is synthesised from several sources and clinical practice, not
-  summarised from one book in its structure.
-- Each card lists references so readers can go to the original.
+Decision of 2026-12-11: books, manuals, treatment protocols and articles follow
+the same rule as questionnaires.
+
+**In the public app only:**
+- literature that is **free for public use**: open-access articles under an
+  open licence, public-domain works, and official free guidelines and
+  protocols published by their holders for public use (e.g. national or WHO
+  guidelines). Each is used under its own licence and linked to the official
+  source;
+- **original TheraGuide text**, written from scratch from general CBT methods
+  and ideas (which copyright does not protect) and from the free sources
+  above.
+
+**Never in the public app or this repository:** copyrighted books and paid
+manuals or protocols (e.g. J. Beck, Leahy, schema therapy texts), including
+quotes, summaries, chapter outlines, paraphrases, reworkings, translations,
+worksheets or tables taken from them. These belong only to the private
+personal layer (above). Public cards link only to sources a reader can open
+freely.
+
+- Content is synthesised from several free sources and clinical practice, not
+  summarised from any one book in its structure.
+- Each public card lists its free sources with links.
 
 ## Translations (Hebrew / Russian)
 
@@ -96,9 +130,10 @@ holder (or our own translation where the licence explicitly allows it, marked
 
 - [ ] Source of every non-original text recorded
 - [ ] Instrument status checked in `THIRD_PARTY_INSTRUMENTS.md` (date + link)
-- [ ] No copied sentences from books (spot-check against the cited source)
+- [ ] Literature: only free sources (open licence, public domain, official free protocols), each linked; nothing summarised or reworked from a copyrighted book
 - [ ] Original forms labelled "не валидировано / not validated", no cut-offs
-- [ ] 🔴 cards contain no items, response options or manual text
+- [ ] Every third-party instrument is in the public scope of the register (no cards for excluded ones)
+- [ ] Nothing from the private personal layer or Drive "My CBT" in the diff
 - [ ] Clinical disclaimer present on every card
 - [ ] Independent review (second AI or human) — 🟢/🟡/🔴 verdict
 
