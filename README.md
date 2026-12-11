@@ -24,7 +24,7 @@ replace supervision, clinical judgement or emergency procedures.
 | **Session planning** | Structured session plan: agenda → homework review → interventions linked to the formulation → summary → new homework |
 | **Techniques library** | Socratic questioning, cognitive restructuring, behavioural activation, exposure and response prevention, behavioural experiments, problem solving, third-wave and mindfulness-based options |
 | **Worksheets & tables** | Original printable/fillable forms generated on the device: thought record, activity monitoring, exposure hierarchy, behavioural experiment plan |
-| **Measures** | Free-to-use instruments (PHQ-9, GAD-7, DASS-21…) with scoring; restricted instruments listed with reference and where to obtain them |
+| **Measures** | Free instruments in full with scoring and source (PHQ-9, GAD-7, PCL-5, WHO-5); conditional ones (DASS-21, C-SSRS) as a card with a link to the official form; protected ones (BDI-II, Y-BOCS…) as a card only: what it measures, how scores are read in our own words, publisher link — no items |
 | **Ask your own AI** *(optional)* | Builds a ready-made, de-identified prompt from the app's content that you can paste into your own AI assistant — nothing passes through TheraGuide |
 
 Every card separates **evidence level**: guideline / RCT evidence / theory /
@@ -46,12 +46,16 @@ clinician notes and written in plain, non-stigmatising language.
 
 - All clinical text is **original**, written for TheraGuide and referenced to
   its sources. Books are cited, not reproduced.
-- Third-party questionnaires are included **only** where the rights holder
-  allows free reproduction; others are listed by name and reference only.
-  Protected instruments are **never adapted or translated** — where needed,
-  TheraGuide provides its own original (non-validated, clearly labelled) forms.
+- Third-party questionnaires are included in full **only** where the rights
+  holder allows it, including use in an app open by link. Protected ones get a
+  card only: what they measure, how scores are read (in our own words) and the
+  publisher's link — never their items.
+- Protected instruments are **never adapted, translated or "mixed"**, and no
+  disclaimer changes that. Where needed, TheraGuide provides its own original
+  forms labelled "не валидировано / not validated".
 - Details: [`docs/COPYRIGHT-POLICY.md`](docs/COPYRIGHT-POLICY.md) ·
-  register: [`docs/THIRD_PARTY_INSTRUMENTS.md`](docs/THIRD_PARTY_INSTRUMENTS.md)
+  register: [`docs/THIRD_PARTY_INSTRUMENTS.md`](docs/THIRD_PARTY_INSTRUMENTS.md) ·
+  card formats: [`docs/INSTRUMENT-CARDS.md`](docs/INSTRUMENT-CARDS.md)
 
 ## Install
 
@@ -72,6 +76,9 @@ Russian · Hebrew · English (clinical terms given with equivalents in all three
 
 ## Disclaimer
 
+> **Не заменяет клиническую оценку. Не является медицинской рекомендацией.**
+> **Not a substitute for clinical assessment. Not medical advice.**
+
 TheraGuide is an educational and clinical-support resource for professionals.
 It is not a medical device, does not provide diagnosis or treatment
 recommendations for individual patients, and is not intended for use by the
@@ -87,7 +94,17 @@ deterioration) follow your local emergency and safety procedures.
 без сервера, ничего не отправляет и не хранит данных пациентов.
 
 Протоколы по расстройствам, концептуализация, план сессии, техники, генератор
-таблиц и рабочих листов, свободные шкалы с подсчётом. Весь текст — оригинальный,
-книги только цитируются как источники; защищённые опросники не копируются и не
-«адаптируются» — вместо них собственные формы с пометкой «не валидировано».
-Не заменяет клиническое суждение, супервизию и экстренную помощь.
+таблиц и рабочих листов. Шкалы по безопасной схеме:
+
+- **свободные** (PHQ-9, GAD-7, PCL-5, WHO-5) — целиком, с подсчётом и источником;
+- **с условиями** (DASS-21, C-SSRS) — карточка и ссылка на официальную форму;
+- **защищённые** (BDI-II, Y-BOCS и др.) — только название, что измеряет, как
+  читать баллы своими словами и ссылка на издателя, без пунктов.
+
+Весь текст оригинальный, книги только цитируются как источники. Защищённые
+опросники не копируются, не переписываются и не «смешиваются», и никакая
+оговорка этого не меняет. Свои инструменты пишутся с нуля, с пометкой
+«не валидировано».
+
+**Не заменяет клиническую оценку. Не является медицинской рекомендацией.**
+Не заменяет супервизию и экстренную помощь.
