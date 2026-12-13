@@ -23,8 +23,10 @@ You may share and adapt it for **non-commercial** purposes, provided you:
 - **Third-party instruments** (questionnaires, scales) — each keeps its own
   licence or terms, listed in `docs/THIRD_PARTY_INSTRUMENTS.md`. Our licence
   never grants rights in someone else's work.
-- **Cited books and articles** — they are referenced, not reproduced; their
-  rights stay with their authors and publishers.
+- **Free third-party sources** (open-access articles, official free
+  guidelines and protocols) — used under their own licences and linked; their
+  rights stay with their authors and publishers. Copyrighted books are not
+  included in TheraGuide.
 
 Why NC-SA: it keeps the material free for clinicians and trainees, prevents
 resale, and is compatible in spirit with instruments such as the WHO-5
