@@ -1,0 +1,21 @@
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  no-network:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Нет внешних адресов и сетевых API
+        run: node tools/check-no-network.mjs
+      - name: Синтаксис скриптов
+        run: for f in assets/js/*.js sw.js tools/*.mjs tools/*.cjs; do node --check "$f"; done
+      - name: Проверка в jsdom
+        run: npm install --no-audit --no-fund --no-package-lock && npm test

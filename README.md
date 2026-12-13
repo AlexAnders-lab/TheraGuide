@@ -4,7 +4,10 @@
 Installable on iPhone and Android from a single link. Runs without a server,
 stores nothing outside the device and contains no patient data.
 
-> Status: early development. Content and app are being built in stages.
+> Status: early development. **v0.1.0** is the first app shell: thought map with
+> Socratic questions, thought record and downward arrow, Russian interface.
+> Content and the other modules are being built in stages. See
+> [`CHANGELOG.md`](CHANGELOG.md).
 
 ---
 
@@ -59,6 +62,23 @@ clinician notes and written in plain, non-stigmatising language.
 2. **iPhone (Safari):** Share □↑ → *Add to Home Screen*.
    **Android (Chrome):** menu ⋮ → *Install app*.
 3. After the first launch it works offline.
+
+## Development
+
+Plain static files, no build step: `index.html`, `assets/`, `sw.js`,
+`manifest.webmanifest`. Fonts are bundled (SIL OFL 1.1), so the app loads
+nothing from other sites.
+
+```sh
+python3 -m http.server 8000      # then open http://localhost:8000
+node tools/check-no-network.mjs  # no external URLs or network APIs
+npm install && npm test          # jsdom smoke test
+```
+
+Each change goes in its own pull request with a CHANGELOG entry; releases get a
+version tag (`v0.1.0`, …). Risky or heavy features sit behind a switch in
+Settings (for example deep 3D, off by default). When the offline cache changes,
+the cache name in `sw.js` is bumped with the version.
 
 ## Languages
 

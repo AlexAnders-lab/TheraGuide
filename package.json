@@ -1,0 +1,14 @@
+{
+  "name": "theraguide",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Офлайн-инструменты КПТ. Статическое PWA без сервера.",
+  "license": "MIT",
+  "scripts": {
+    "check": "node tools/check-no-network.mjs",
+    "test": "node tools/smoke-test.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "24.1.3"
+  }
+}
