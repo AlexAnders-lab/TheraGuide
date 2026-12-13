@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru" data-depth="1" data-motion="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'; manifest-src 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#071a22">
+<meta name="description" content="THERAGuide: офлайн-инструменты КПТ. Карта мыслей с сократическими вопросами, дневник мыслей, стрелка вниз. Данные остаются на устройстве.">
+<title>THERAGuide</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/manrope-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/js/core.js" defer></script>
+<script src="assets/js/splash.js" defer></script>
+<script src="assets/js/map.js" defer></script>
+<script src="assets/js/record.js" defer></script>
+<script src="assets/js/arrow.js" defer></script>
+<script src="assets/js/settings.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<header class="top">
+  <a class="brand" href="#/"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="11" cy="17" r="8" fill="none" stroke="var(--acc2)" stroke-width="2"/><path d="M8 13c4 2 6 6 4 10M6 18c4-1 8 0 10 3M18 15c3-4 5-6 10-8M24 9l4 2M23 12l3 4" fill="none" stroke="var(--acc)" stroke-width="2" stroke-linecap="round"/></svg>THERAGuide</a>
+  <nav class="nav" aria-label="Разделы">
+    <a href="#/">Главная</a>
+    <a href="#/map">Карта мыслей</a>
+    <a href="#/record">Дневник мыслей</a>
+    <a href="#/arrow">Стрелка вниз</a>
+    <a href="#/settings">Настройки</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ===== Главная: заставка «нить → ветви» ===== -->
+<section class="view" id="v-home" data-title="THERAGuide">
+  <div class="hero band">
+    <div class="lay far" aria-hidden="true"></div>
+    <div class="lay mid" aria-hidden="true"></div>
+    <div class="lay near" aria-hidden="true"><svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice"><g class="drift"><path d="M-50 560 C 200 450 380 660 620 540 S 1000 400 1260 490"/><path d="M-40 160 C 220 100 360 250 600 190 S 980 70 1250 140"/></g></svg></div>
+    <div>
+      <p class="kick">Инструменты КПТ, офлайн</p>
+      <h1>THERAGuide</h1>
+      <p class="lead">Распутать клубок мыслей: разветвить мысль на карте, записать её в дневник, спуститься стрелкой вниз к глубинному убеждению.</p>
+      <div class="cta"><a class="btn pri" href="#/map">Открыть карту мыслей</a><a class="btn" href="#/record">Дневник мыслей</a></div>
+    </div>
+    <figure class="stage tilt"><div id="art"></div><figcaption class="vh">Клубок нити распутывается в ветки размышления.</figcaption><button type="button" class="replay" id="replay">Повторить</button></figure>
+  </div>
+  <div class="band" style="padding-top:0">
+    <div class="wrap">
+      <div class="tools3">
+        <a class="tool card tilt" href="#/map"><h3>Карта мыслей</h3><small><bdi lang="he" dir="rtl">מפת חשיבה</bdi> · mind map</small><p>Свободно разветвить мысль. Сократические вопросы из банка становятся новыми ветками.</p></a>
+        <a class="tool card tilt" href="#/record"><h3>Дневник мыслей</h3><small><bdi lang="he" dir="rtl">יומן מחשבות</bdi> · thought record</small><p>Ситуация, эмоция, мысль, доводы за и против, сбалансированная мысль.</p></a>
+        <a class="tool card tilt" href="#/arrow"><h3>Стрелка вниз</h3><small><bdi lang="he" dir="rtl">החץ היורד</bdi> · downward arrow</small><p>Шаг за шагом от автоматической мысли к глубинному убеждению.</p></a>
+      </div>
+      <p class="note" style="margin-top:20px"><span><b>Данные только на этом устройстве.</b> Ничего не отправляется в сеть. Не вводите имена, даты рождения, номера документов и другие данные, по которым можно узнать человека. Приложение не заменяет клиническую оценку.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Карта мыслей ===== -->
+<section class="view band" id="v-map" data-title="Карта мыслей" hidden>
+  <div class="wrap">
+    <div class="vhead"><h2>Карта мыслей <span class="term">(<bdi lang="he" dir="rtl">מפת חשיבה</bdi>, mind map)</span></h2></div>
+    <p class="orig">Оригинальная форма TheraGuide, не валидированный инструмент</p>
+    <p class="note"><span><b>Без личных данных.</b> Не пишите имена и детали, по которым можно узнать человека. Всё хранится только в этом браузере.</span></p>
+    <div class="thought card tilt">
+      <div>
+        <div class="tl">Автоматическая мысль (<bdi lang="he" dir="rtl">מחשבה אוטומטית</bdi>, automatic thought)</div>
+        <p class="tt" id="thoughtText"></p>
+      </div>
+      <div class="belief">
+        <label for="bBefore">Насколько верю сейчас: <b id="bBeforeV"></b></label>
+        <input type="range" id="bBefore" min="0" max="100" step="5">
+        <label for="bAfter">После разбора: <b id="bAfterV"></b></label>
+        <input type="range" id="bAfter" min="0" max="100" step="5">
+        <div class="bars" aria-hidden="true"><div class="bar"><i id="barB"></i></div><div class="bar alt"><i id="barA"></i></div></div>
+      </div>
+    </div>
+    <p class="when">Выберите узел, затем вопрос из банка: он станет новой веткой с местом для ответа. На узком экране карта становится деревом. Тип узла меняет его вид.</p>
+    <div class="mapgrid">
+      <div class="mapwrap card" id="mapwrap"><div class="map" id="map"></div></div>
+      <aside class="side card" aria-label="Правка карты">
+        <div class="edit">
+          <label for="nodeText">Текст выбранного узла</label>
+          <textarea id="nodeText" rows="3"></textarea>
+          <div class="kinds" role="group" aria-label="Тип узла" id="kinds"></div>
+          <div class="row"><button type="button" id="mAdd">+ Ветка</button><button type="button" id="mFold">Свернуть</button><button type="button" id="mDel">Удалить</button></div>
+          <div class="row"><button type="button" id="mUndo">Отменить</button><button type="button" id="mSample">Учебный пример</button><button type="button" class="danger" id="mClear">Очистить карту</button></div>
+        </div>
+        <h3>Сократические вопросы <span class="term">(<bdi lang="he" dir="rtl">תשאול סוקרטי</bdi>, Socratic questioning)</span></h3>
+        <p class="hint">Формулировки TheraGuide, своими словами.</p>
+        <div id="bank"></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Дневник мыслей ===== -->
+<section class="view band" id="v-record" data-title="Дневник мыслей" hidden>
+  <div class="wrap">
+    <h2>Дневник мыслей <span class="term">(<bdi lang="he" dir="rtl">יומן מחשבות</bdi>, thought record)</span></h2>
+    <p class="orig">Оригинальная форма TheraGuide, не валидированный инструмент</p>
+    <p class="note"><span><b>Без личных данных.</b> Опишите ситуацию обобщённо, без имён, мест и дат, по которым можно узнать человека.</span></p>
+    <p class="when">Запись после ситуации. Ячейки правятся прямо в таблице; на телефоне строка становится карточкой. Оценки эмоций от 0 до 100.</p>
+    <div class="scroll"><table class="stack" id="recT"></table></div>
+    <p class="hint" id="distHint">Искажения мышления (<bdi lang="he" dir="rtl">עיוותי חשיבה</bdi>, cognitive distortions): поставьте курсор в столбец «Искажение» и нажмите название.</p>
+    <div class="dists" id="dists" role="group" aria-labelledby="distHint"></div>
+    <div class="row"><button type="button" id="recAdd">+ Строка</button><button type="button" id="recSample">Учебный пример</button><button type="button" class="danger" id="recClear">Очистить дневник</button></div>
+  </div>
+</section>
+
+<!-- ===== Стрелка вниз ===== -->
+<section class="view band" id="v-arrow" data-title="Стрелка вниз" hidden>
+  <div class="wrap">
+    <h2>Стрелка вниз <span class="term">(<bdi lang="he" dir="rtl">החץ היורד</bdi>, downward arrow)</span></h2>
+    <p class="orig">Оригинальная форма TheraGuide, не валидированный инструмент</p>
+    <p class="note"><span><b>Без личных данных.</b> Всё хранится только в этом браузере.</span></p>
+    <p class="when">Спуск от автоматической мысли к глубинному убеждению: на каждом шаге вопрос «если это так, что это значит?». Вопрос и ответ можно править. Последний шаг отмечается как глубинное убеждение.</p>
+    <div class="steps" id="steps"></div>
+    <div class="row"><button type="button" id="aAdd">Ещё шаг вниз</button><button type="button" id="aDel">Убрать последний</button><button type="button" id="aSample">Учебный пример</button><button type="button" class="danger" id="aClear">Очистить</button></div>
+  </div>
+</section>
+
+<!-- ===== Настройки ===== -->
+<section class="view band" id="v-settings" data-title="Настройки" hidden>
+  <div class="wrap narrow">
+    <h2>Настройки</h2>
+    <div class="set card">
+      <h3>Вид</h3>
+      <p><span class="hint" id="l-dep">Объём</span><br><span class="seg" role="group" aria-labelledby="l-dep" id="segDepth"><button type="button" data-v="0">Плоско</button><button type="button" data-v="1">Мягкий</button></span></p>
+      <label class="tg"><input type="checkbox" id="optMotion"><span>Меньше анимации<small>Убирает движение заставки, параллакс и плавные переходы. По умолчанию следует настройке системы.</small></span></label>
+      <label class="tg"><input type="checkbox" id="optContrast"><span>Высокий контраст<small>Светлее подписи и линии.</small></span></label>
+      <div class="exp">
+        <h4>Экспериментальное</h4>
+        <label class="tg"><input type="checkbox" id="optDeep"><span>Глубокий 3D<small>Наклон карточек за указателем и объёмная карта мыслей. Может тормозить на слабых телефонах. По умолчанию выключено.</small></span></label>
+      </div>
+    </div>
+    <div class="set card">
+      <h3>Данные</h3>
+      <p class="hint">Всё хранится только в этом браузере на этом устройстве. Если очистить данные браузера, записи пропадут. Перед обновлением приложения или сменой устройства сделайте экспорт.</p>
+      <div class="row"><button type="button" id="exportBtn">Экспорт в файл</button><button type="button" id="importBtn">Импорт из файла</button><input type="file" id="importFile" accept="application/json,.json" class="vh" tabindex="-1" aria-hidden="true"></div>
+      <div class="row"><button type="button" class="danger" id="wipeBtn">Удалить все данные</button></div>
+      <p class="status" id="dataStatus" role="status" aria-live="polite"></p>
+    </div>
+    <div class="set card">
+      <h3>О приложении</h3>
+      <p>THERAGuide <span id="ver"></span>. Инструменты для работы в когнитивно-поведенческой терапии (<bdi lang="he" dir="rtl">טיפול קוגניטיבי-התנהגותי</bdi>, CBT).</p>
+      <p>Не заменяет клиническую оценку и не ставит диагноз. Формы TheraGuide оригинальные и не валидированы; у них нет пороговых значений и норм.</p>
+      <p>Нет сервера, аккаунтов и аналитики. Приложение не делает сетевых запросов.</p>
+      <p class="hint">Код: MIT. Тексты: CC BY-NC-SA 4.0. Шрифты Manrope и Rubik: SIL Open Font License 1.1.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="band" style="padding-block:18px">
+  <div class="wrap"><p>Данные остаются на этом устройстве. Не заменяет клиническую оценку.</p></div>
+</footer>
+</body>
+</html>
